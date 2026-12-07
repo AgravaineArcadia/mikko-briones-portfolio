@@ -1,0 +1,21 @@
+# OS and editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Never commit environments, secrets or data
+.env
+.env.*
+*.key
+*.pem
+.venv/
+venv/
+__pycache__/
+*.sqlite
+*.db
+*.csv
+*.log

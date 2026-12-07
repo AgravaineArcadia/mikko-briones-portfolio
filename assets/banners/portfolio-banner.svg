@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Mikko Erron C. Briones – Computer Science student portfolio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1b2a"/>
+      <stop offset="1" stop-color="#1b3a5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="240" fill="url(#bg)"/>
+  <g fill="none" stroke="#3d6a94" stroke-width="1.5" opacity="0.55">
+    <circle cx="1030" cy="70" r="6"/><circle cx="1110" cy="120" r="6"/><circle cx="1010" cy="170" r="6"/><circle cx="930" cy="110" r="6"/>
+    <path d="M1030 70 L1110 120 L1010 170 L930 110 Z M1030 70 L1010 170 M930 110 L1110 120"/>
+  </g>
+  <text x="60" y="105" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="600" fill="#ffffff">Mikko Erron C. Briones</text>
+  <text x="60" y="148" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#b9cfe4">BS Computer Science · San Beda University</text>
+  <text x="60" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#8fb1d1">Software Development · AI / Machine Learning · Cybersecurity · Data Science</text>
+</svg>
